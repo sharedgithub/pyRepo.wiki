@@ -17,3 +17,5 @@ x=list(y)
 now you are giving copy of y so no worries 
 
 numerical python => numpy
+
+a=np.array([2,'3']) if one element is string all will change to string is call coercing
