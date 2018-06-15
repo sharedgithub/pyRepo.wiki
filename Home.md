@@ -30,7 +30,7 @@ for key,value in my_dict.items():
 
 global and nonlocal keyword
 
-for lab, val in df.iterrows():
+for lab, val in df.iterrows(): //for data frames
 
 df[1] will return series d[[1]] will return dataframe
 
